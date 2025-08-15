@@ -1,0 +1,66 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body {
+    background-image: url(/Images/rick.jpg); 
+    background-repeat: no-repeat;
+    background-size:auto;
+    background-position: center;
+    background-attachment: fixed; 
+}
+/* header nav {
+    padding: 40px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 50px;
+    margin: 60px auto 0; 
+    width: 80%;
+} */
+h3 {
+    color: darkgray;
+    margin-top: 50px;
+    margin-left: 20px;
+    font-size: 7px;
+}
+/* header nav a img {
+    width: 50px;
+    border-radius: 100%;
+} */
+header nav ul {
+    display: flex;
+    gap: 60px;
+    margin-top: 0px;
+    margin-left: 900px;
+}
+header nav ul li {
+    list-style-type: none;
+}
+header nav ul li a {
+    text-decoration: none;
+    color: darkgray;
+    font-size: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 250px;
+    color: darkgray;
+}
+p {
+    color:darkgray;
+    text-align: center;
+    margin-top: 20px;
+}
+button {
+    text-align: center;
+    margin-left: 610px;
+    margin-top: 40px;
+    width: 150px;
+    height: 50px;
+    color: darkgray;
+    background-color: blue;
+    border: none;
+}

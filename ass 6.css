@@ -1,0 +1,102 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body {
+    overflow-x: hidden;
+}
+.container {
+    display: flex;
+    /* position: relative; */
+    /* margin-left: 20px; */
+}
+
+.red {
+    background-color: thistle;
+    /* margin-left: 20px; */
+}
+.freelancer {
+    margin-left: 20px;
+    margin-top: 20px;
+    font-size:10px;
+    color: white;
+}
+h1 {
+    margin-top: 200px;
+    /* text-align: center; */
+    margin-left: 80px;
+    color: white;
+}
+.paragraph {
+    /* text-align: center; */
+    margin-left: 80px;
+    margin-top: 10px;
+    color: white;
+}
+.MORE{
+    margin-left: 80px;
+    margin-top: 40px;
+    width: 150px;
+    height: 50px;
+    background-color:rgba(165, 42, 42, 0.63);
+    border: none;
+    color: white;
+    margin-right: 20px;
+}
+.hire {
+    width: 150px;
+    height: 50px;
+    border: none;
+}
+.image {
+    width:1350px;
+    height: 102px;
+} 
+
+.balls {
+    position: relative;
+    bottom: 50px;
+    left: 80px;
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.ball {
+    background-color:rgba(165, 42, 42, 0.63);
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.small-square {
+    background-color: white;
+    height: 10px;
+    width: 10px;
+   
+}
+
+div.red {
+    position: relative;
+    animation-name: left;
+    animation-duration: 3s;
+    animation-timing-function: ease-in-out;
+}
+div.green {
+    position: relative;
+    animation-name: right;
+    animation-duration: 3s;
+    animation-timing-function: ease-in-out;
+}
+@keyframes left {
+    from {left: -100vw;}
+    to {left: 0vw}
+} 
+
+@keyframes right {
+    from{right: -100vw;}
+    to{right: 0vw;}
+}

@@ -1,0 +1,15 @@
+h2 {
+    text-align: center;
+    font-size: 80px;
+}
+ul, ol, td, tr{
+    font-size: 20px;
+    color:rgba(0, 0, 0, 0.829);
+}
+button {
+    font-size: 50px;
+    color: aqua;
+    background-color:gray;
+    border: none;
+}
+

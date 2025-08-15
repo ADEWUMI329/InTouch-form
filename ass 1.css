@@ -1,0 +1,45 @@
+* {
+    padding: 0;
+    margin-top: 0;
+    box-sizing: border-box;
+}
+body{
+}
+a {
+    font-size: 40px;
+    background-color: black;
+    color: white;
+    text-decoration: 1px solid underline;
+    
+}
+form {text-align: justify;
+    font-size: 20px;
+    background-color: whitesmoke;
+    margin-left: 450px;
+    margin-right: 450px;
+    margin-top: 20px;
+    width: 400px;
+}
+input {
+    width: 200px ;
+    line-height: 30px;
+    border: none;
+}
+label {
+    font-size: 20px;
+    margin-left: 20px;
+
+}
+h1 {
+    margin-left: 20px;
+}
+.f {
+    margin-bottom: 0px;
+}
+button {
+    width: 200px;
+}
+span {
+    display: flex;
+    gap: 10px;
+}
